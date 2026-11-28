@@ -28,7 +28,7 @@ A recommender system for low-carbon, healthy eating: collaborative filtering pic
 ![Architecture](docs/architecture.svg)
 
 - **Collaborative filtering for food** — k-means groups users by their meals, quiz answers and personal data, with k chosen by silhouette score; each cluster's foods are ranked by popularity, carbon and calories
-- **Content-based filtering for articles** — Chinese health articles, collected with a Selenium and BeautifulSoup crawler, are split into words by jieba; TF-IDF cosine similarity then matches each user's quiz answers and reading history to the unread ones
+- **Content-based filtering for articles** — Chinese health articles from [健康遠見](https://health.gvm.com.tw), collected with a Selenium and BeautifulSoup crawler, are split into words by jieba; TF-IDF cosine similarity then matches each user's quiz answers and reading history to the unread ones
 - **Asynchronous recommendations** — the recommenders run in the background after each save, one at a time and at low priority, so pages never wait for them
 
 ---
